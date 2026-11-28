@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Georgia, serif;
+
+  /* Nestora theme: deep forest green with warm brass on white and soft sage */
+  /* Forest (titles, dark bands, the footer, buttons) */
+  --color-forest: #1f3d36;
+  --color-forest-deep: #132a25;
+  --color-forest-ink: #10231f;
+  /* Brass (highlighted title words, labels, icons, the main buttons) */
+  --color-brass: #c19a5b;
+  --color-brass-deep: #a5803f;
+  --color-brass-light: #dcc196;
+  --color-brass-soft: #f5eee2;
+
+  /* Text */
+  --color-text: #46524e;
+  --color-text-soft: #5d6965;
+  --color-text-muted: #7b8682;
+  --color-white: #ffffff;
+  --color-white-85: rgba(255, 255, 255, 0.85);
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-20: rgba(255, 255, 255, 0.2);
+  --color-white-12: rgba(255, 255, 255, 0.12);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #ffffff;
+  /* the soft sage of the properties and contact bands */
+  --color-bg-sage: #f3f6f3;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #e9eeea;
+  --color-border: #e3e8e4;
+  --color-border-strong: #cfd8d2;
+
+  /* Shadows and overlays */
+  --color-shadow-strong: rgba(16, 35, 31, 0.22);
+  --color-overlay: rgba(16, 35, 31, 0.55);
+}

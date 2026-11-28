@@ -1,0 +1,726 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-manrope)",
+        "display": "var(--font-playfair-display)"
+      }
+    },
+    "metadata": {
+      "title": "Nestora Realty | Homes, Villas & Commercial Spaces in Delhi NCR",
+      "description": "Nestora Realty helps families and investors buy, sell and rent verified villas, apartments, homes and commercial spaces across Gurugram, Noida and South Delhi.",
+      "lang": "en"
+    },
+    "company": {
+      "logoText": "Nestora",
+      "logoSubtext": "Realty",
+      "logoMark": "/images/nestora-mark.svg",
+      "logoMarkLight": "/images/nestora-mark-light.svg",
+      "logoMarkWidth": 48,
+      "logoMarkHeight": 48,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "value": "+1 0000000000",
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "value": "info@xyz.com",
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Visit Our Office",
+          "value": "123 Main Street,\nNew York, NY 10001",
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "hours",
+          "icon": "TbClock",
+          "title": "Working Hours",
+          "value": "Mon – Sat\n9:30 AM – 7:00 PM"
+        }
+      ],
+      "socialLabel": "Follow Nestora",
+      "socialLinks": [
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "linkedin",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
+      ]
+    },
+    "Footer": {
+      "logoUrl": "#home",
+      "homeLabel": "Nestora Realty — back to top",
+      "about": "Verified homes, honest advice and a team that stays with you from the first visit to the day you get your keys.",
+      "linkGroups": [
+        {
+          "id": "explore",
+          "title": "Explore",
+          "links": [
+            {
+              "id": "home",
+              "label": "Home",
+              "url": "#home"
+            },
+            {
+              "id": "about",
+              "label": "About Us",
+              "url": "#about"
+            },
+            {
+              "id": "properties",
+              "label": "Properties",
+              "url": "#properties"
+            },
+            {
+              "id": "gallery",
+              "label": "Gallery",
+              "url": "#gallery"
+            },
+            {
+              "id": "contact",
+              "label": "Contact",
+              "url": "#contact"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "title": "Services",
+          "links": [
+            {
+              "id": "buy",
+              "label": "Buy a Home",
+              "url": "#services"
+            },
+            {
+              "id": "sell",
+              "label": "Sell Your Property",
+              "url": "#services"
+            },
+            {
+              "id": "rent",
+              "label": "Rent & Lease",
+              "url": "#services"
+            },
+            {
+              "id": "faq",
+              "label": "FAQs",
+              "url": "#faq"
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Contact",
+      "copyrightText": "© {year} Nestora Realty. All Rights Reserved. Powered by Lestow."
+    }
+  },
+  "categories": {
+    "RealEstate": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "RealEstateHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Nestora Realty — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "properties",
+                  "label": "Properties",
+                  "url": "#properties"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "gallery",
+                  "label": "Gallery",
+                  "url": "#gallery"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "button": {
+                "text": "Contact Us",
+                "url": "#contact"
+              },
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "RealEstateHero1": {
+              "id": "home",
+              "badge": "100% Verified Properties · Zero Hidden Charges",
+              "titleTop": "Discover a Home\nThat Feels Like",
+              "titleAccent": "Yours",
+              "description": "Verified villas, apartments and workspaces in the city’s finest\nneighbourhoods, with guidance you can trust at every step.",
+              "primaryButton": {
+                "text": "Explore Properties",
+                "url": "#properties"
+              },
+              "secondaryButton": {
+                "text": "Talk to an Expert",
+                "url": "#contact",
+                "icon": "TbPhone"
+              },
+              "image": "/images/hero-dusk-villa.webp",
+              "imageAlt": "A modern single-storey villa glowing with warm lights at dusk, behind a lawn of tall grass",
+              "search": {
+                "label": "Find a property",
+                "fields": [
+                  {
+                    "id": "city",
+                    "label": "Location",
+                    "icon": "TbMapPin",
+                    "options": [
+                      {
+                        "value": "",
+                        "label": "Any location"
+                      },
+                      {
+                        "value": "gurugram",
+                        "label": "Gurugram"
+                      },
+                      {
+                        "value": "noida",
+                        "label": "Noida"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "category",
+                    "label": "Property Type",
+                    "icon": "TbBuildingEstate",
+                    "options": [
+                      {
+                        "value": "",
+                        "label": "Any type"
+                      },
+                      {
+                        "value": "villa",
+                        "label": "Villa"
+                      },
+                      {
+                        "value": "apartment",
+                        "label": "Apartment"
+                      },
+                      {
+                        "value": "commercial",
+                        "label": "Commercial"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "status",
+                    "label": "Looking To",
+                    "icon": "TbKey",
+                    "options": [
+                      {
+                        "value": "",
+                        "label": "Buy or rent"
+                      },
+                      {
+                        "value": "sale",
+                        "label": "Buy"
+                      },
+                      {
+                        "value": "rent",
+                        "label": "Rent"
+                      }
+                    ]
+                  }
+                ],
+                "button": "Search",
+                "resultsUrl": "#properties"
+              }
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "RealEstateAbout1": {
+              "id": "about",
+              "label": "About Nestora",
+              "titleTop": "Turning Dreams Into",
+              "titleAccent": "Addresses",
+              "description": "For over fifteen years we have helped families, professionals and investors find the right place to live and grow, with verified listings, clear pricing and support until the keys are in your hand.",
+              "pointsLabel": "What sets us apart",
+              "points": [
+                "100% verified listings",
+                "Transparent pricing",
+                "Dedicated relationship manager",
+                "Legal & loan support"
+              ],
+              "stats": [
+                {
+                  "id": "families",
+                  "value": "1,200+",
+                  "label": "Happy Families"
+                },
+                {
+                  "id": "sold",
+                  "value": "850+",
+                  "label": "Properties Sold"
+                },
+                {
+                  "id": "projects",
+                  "value": "40+",
+                  "label": "Prime Projects"
+                }
+              ],
+              "experience": {
+                "id": "experience",
+                "value": "15+",
+                "label": "Years of\nExperience"
+              },
+              "image": "/images/about-facade.webp",
+              "imageAlt": "The layered stone and glass facade of a modern home with warm lights and plants on its balconies",
+              "secondImage": "/images/about-handshake.webp",
+              "secondImageAlt": "A buyer and an agent shaking hands over a small house model and a set of keys"
+            }
+          }
+        },
+        "Properties": {
+          "variants": {
+            "RealEstateProperties1": {
+              "id": "properties",
+              "label": "Featured Listings",
+              "titleTop": "Handpicked Homes for",
+              "titleAccent": "Every Lifestyle",
+              "description": "Three of our most loved listings right now: a private villa, a family apartment and a premium workspace.",
+              "detailsLabel": "Enquire",
+              "detailsUrl": "#contact",
+              "emptyText": "No property matches this search yet — tell us what you need and we’ll find it for you.",
+              "resetLabel": "Show all properties",
+              "items": [
+                {
+                  "id": "skyline-pool-villa",
+                  "status": "sale",
+                  "statusLabel": "For Sale",
+                  "category": "villa",
+                  "city": "gurugram",
+                  "title": "Skyline Pool Villa",
+                  "location": "DLF Phase 5, Gurugram",
+                  "price": "₹4.75 Cr",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "5 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "5 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "4,800 sq.ft"
+                    }
+                  ],
+                  "image": "/images/property-pool-villa.webp",
+                  "imageAlt": "A white and stone two-storey villa with a private infinity pool"
+                },
+                {
+                  "id": "greenleaf-residences",
+                  "status": "sale",
+                  "statusLabel": "For Sale",
+                  "category": "apartment",
+                  "city": "noida",
+                  "title": "Greenleaf Residences",
+                  "location": "Sector 150, Noida",
+                  "price": "₹1.35 Cr",
+                  "features": [
+                    {
+                      "id": "beds",
+                      "icon": "TbBed",
+                      "text": "3 Beds"
+                    },
+                    {
+                      "id": "baths",
+                      "icon": "TbBath",
+                      "text": "3 Baths"
+                    },
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "1,950 sq.ft"
+                    }
+                  ],
+                  "image": "/images/property-residences.webp",
+                  "imageAlt": "Brick and white apartment blocks with balconies around a green courtyard"
+                },
+                {
+                  "id": "atrium-business-hub",
+                  "status": "rent",
+                  "statusLabel": "For Rent",
+                  "category": "commercial",
+                  "city": "gurugram",
+                  "title": "Atrium Business Hub",
+                  "location": "Golf Course Ext. Road, Gurugram",
+                  "price": "₹1.8 L",
+                  "priceSuffix": "/month",
+                  "features": [
+                    {
+                      "id": "area",
+                      "icon": "TbRulerMeasure",
+                      "text": "3,200 sq.ft"
+                    },
+                    {
+                      "id": "floor",
+                      "icon": "TbStairs",
+                      "text": "6th Floor"
+                    },
+                    {
+                      "id": "parking",
+                      "icon": "TbParking",
+                      "text": "8 Parking"
+                    }
+                  ],
+                  "image": "/images/property-office.webp",
+                  "imageAlt": "A curved glass office tower against a clear blue sky"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "RealEstateServices1": {
+              "id": "services",
+              "label": "What We Do",
+              "titleTop": "Property Services",
+              "titleAccent": "Under One Roof",
+              "description": "Whether you are buying your first home or growing a portfolio, our specialists handle every detail.",
+              "linkLabel": "Get started",
+              "linkUrl": "#contact",
+              "items": [
+                {
+                  "id": "buy",
+                  "icon": "TbHomeSearch",
+                  "title": "Buy a Home",
+                  "description": "Shortlists matched to your budget, guided site visits and expert negotiation on price."
+                },
+                {
+                  "id": "sell",
+                  "icon": "TbHomeDollar",
+                  "title": "Sell Your Property",
+                  "description": "Accurate valuation, professional photos and marketing to serious, verified buyers."
+                },
+                {
+                  "id": "rent",
+                  "icon": "TbKey",
+                  "title": "Rent & Lease",
+                  "description": "Homes and offices for rent, tenant verification and clear, fair lease agreements."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "RealEstateGallery1": {
+              "id": "gallery",
+              "label": "Inside Our Homes",
+              "titleTop": "Spaces Designed for",
+              "titleAccent": "Modern Living",
+              "description": "A closer look at the architecture, interiors and details our clients fall in love with.",
+              "items": [
+                {
+                  "id": "pool-villa",
+                  "title": "Poolside Living",
+                  "caption": "Private villa, Gurugram",
+                  "image": "/images/gallery-pool-villa.webp",
+                  "imageAlt": "A white villa with a wooden-ceiling terrace and a long swimming pool",
+                  "width": 1400,
+                  "height": 933
+                },
+                {
+                  "id": "lounge",
+                  "title": "Warm Lounges",
+                  "caption": "Penthouse, South Delhi",
+                  "image": "/images/gallery-lounge.webp",
+                  "imageAlt": "A calm living room with a grey sofa, a knitted throw and indoor plants",
+                  "width": 900,
+                  "height": 1350
+                },
+                {
+                  "id": "marble-kitchen",
+                  "title": "Premium Finishes",
+                  "caption": "Villa, Chhatarpur",
+                  "image": "/images/gallery-marble-kitchen.webp",
+                  "imageAlt": "A white kitchen with a marble island, fresh lemons and copper cookware",
+                  "width": 1200,
+                  "height": 719
+                },
+                {
+                  "id": "kitchen",
+                  "title": "Smart Kitchens",
+                  "caption": "Family home, Noida",
+                  "image": "/images/gallery-kitchen.webp",
+                  "imageAlt": "A kitchen with grey cabinets, open wooden shelves and a window above the sink",
+                  "width": 900,
+                  "height": 1200
+                },
+                {
+                  "id": "family-homes",
+                  "title": "Family Neighbourhoods",
+                  "caption": "Independent homes, Noida",
+                  "image": "/images/gallery-family-homes.webp",
+                  "imageAlt": "A row of brick family homes with gabled roofs, driveways and front lawns",
+                  "width": 1400,
+                  "height": 933
+                },
+                {
+                  "id": "white-tower",
+                  "title": "Clean Architecture",
+                  "caption": "Residences, Noida",
+                  "image": "/images/gallery-white-tower.webp",
+                  "imageAlt": "A white modern apartment building seen from below against a pale sky",
+                  "width": 900,
+                  "height": 1274
+                },
+                {
+                  "id": "glass-tower",
+                  "title": "Landmark Offices",
+                  "caption": "Business district, Gurugram",
+                  "image": "/images/gallery-glass-tower.webp",
+                  "imageAlt": "A curved glass office tower with rows of windows",
+                  "width": 900,
+                  "height": 1350
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "RealEstateTestimonials1": {
+              "id": "testimonials",
+              "label": "Client Stories",
+              "titleTop": "Loved by Families",
+              "titleAccent": "Across NCR",
+              "description": "Here’s what homeowners and investors say about working with us.",
+              "rating": {
+                "id": "rating",
+                "value": "4.9",
+                "label": "Average rating from 600+ reviews"
+              },
+              "ratingLabel": "{stars} out of 5 stars",
+              "items": [
+                {
+                  "id": "neha-kapoor",
+                  "quote": "Nestora understood exactly what we wanted by the third visit, and handled the paperwork so smoothly that moving in felt easy.",
+                  "name": "Neha Kapoor",
+                  "role": "Homeowner, Sector 150 Noida",
+                  "stars": 5
+                },
+                {
+                  "id": "vikram-sethi",
+                  "quote": "Their valuation was spot on. Our villa sold above the asking price in under six weeks, with updates after every viewing.",
+                  "name": "Vikram Sethi",
+                  "role": "Sold a villa in Gurugram",
+                  "stars": 5
+                },
+                {
+                  "id": "aisha-rahman",
+                  "quote": "As a first-time investor I needed honest advice, not a sales pitch. The rental yield is even better than they projected.",
+                  "name": "Aisha Rahman",
+                  "role": "Investor, Golf Course Road",
+                  "stars": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "RealEstateFaq1": {
+              "id": "faq",
+              "label": "Good to Know",
+              "titleTop": "Answers to Your",
+              "titleAccent": "Questions",
+              "description": "Everything you need to know before you buy, sell or rent with Nestora.",
+              "image": "/images/faq-keys-model-homes.webp",
+              "imageAlt": "A hand holding a set of house keys above small model houses",
+              "help": {
+                "title": "Still have a question?",
+                "text": "Our property advisors reply within an hour.",
+                "button": {
+                  "text": "Call +1 0000000000",
+                  "url": "tel:+10000000000",
+                  "icon": "TbPhone"
+                }
+              },
+              "items": [
+                {
+                  "id": "fees",
+                  "question": "Do you charge buyers a brokerage fee?",
+                  "answer": "Our fee depends on the property and is always shared in writing before your first site visit. There are no hidden charges at any stage."
+                },
+                {
+                  "id": "verified",
+                  "question": "How do you verify the properties you list?",
+                  "answer": "Every listing goes through a title check, approval and RERA verification where applicable, and a physical inspection by our team before it goes live."
+                },
+                {
+                  "id": "loan",
+                  "question": "Can you help me get a home loan?",
+                  "answer": "Yes. We work with leading banks and housing finance companies, compare offers for you and help you prepare the documents for a quick approval."
+                },
+                {
+                  "id": "nri",
+                  "question": "Do you work with NRI buyers and sellers?",
+                  "answer": "Absolutely. We offer video walkthroughs, digital documentation and power-of-attorney support, so you can complete the whole process from abroad."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "RealEstateContact1": {
+              "id": "contact",
+              "label": "Get in Touch",
+              "titleTop": "Let’s Find Your",
+              "titleAccent": "Perfect Place",
+              "description": "Share a few details and a property advisor will call you back within one working hour.",
+              "form": {
+                "title": "Schedule a free consultation",
+                "fields": {
+                  "name": {
+                    "placeholder": "Full Name *"
+                  },
+                  "phone": {
+                    "placeholder": "Phone Number *"
+                  },
+                  "email": {
+                    "placeholder": "Email Address *"
+                  },
+                  "interest": {
+                    "placeholder": "I’m interested in *",
+                    "options": [
+                      "Buying a home",
+                      "Selling a property",
+                      "Renting or leasing",
+                      "Investment advice",
+                      "Commercial space"
+                    ]
+                  },
+                  "message": {
+                    "placeholder": "Tell us about your requirement (optional)"
+                  }
+                },
+                "button": "Request a Call Back",
+                "sending": "Sending...",
+                "note": "We respect your privacy. No spam, ever.",
+                "successTitle": "Thank you, {name}!",
+                "success": "Your request has been received. A property advisor will call you shortly.",
+                "closeLabel": "Close message"
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "RealEstateHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "RealEstateHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "RealEstateAbout1"
+                },
+                {
+                  "key": "Properties",
+                  "component": "RealEstateProperties1"
+                },
+                {
+                  "key": "Services",
+                  "component": "RealEstateServices1"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "RealEstateGallery1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "RealEstateTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "RealEstateFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "RealEstateContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

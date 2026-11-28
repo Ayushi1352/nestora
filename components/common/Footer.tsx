@@ -1,0 +1,96 @@
+import type { CompanyData, FooterData } from "@/types/templates.types";
+import { Icon } from "@/components/ui/Icon";
+import { Logo } from "@/components/ui/Logo";
+import { fill } from "@/components/ui/text";
+
+/** Fills `{year}` in the copyright line; cached so the footer can still be prerendered. */
+async function currentYear() {
+  "use cache";
+  return new Date().getFullYear();
+}
+
+const external = (url: string) => (url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {});
+
+/**
+ * Deep forest green: the light logo, a short line about the company and the social links; two columns of links; the
+ * contact details; then a thin line and the copyright, centred.
+ * Phones: the brand block, the two link columns side by side, then the contact details; from 768px up all four
+ * columns in one row.
+ */
+export const Footer = async ({ data, company }: { data?: FooterData; company: CompanyData }) => {
+  if (!data) return null;
+  const copyright = fill(data.copyrightText, { year: await currentYear() });
+  const heading = "font-display text-[1.2rem] font-semibold text-[var(--color-white)] lg:text-[1.9rem]";
+  const linkClass = "font-sans text-[0.95rem] text-[var(--color-white-70)] transition-colors hover:text-[var(--color-brass-light)] lg:text-[1.35rem]";
+
+  return (
+    <footer className="bg-[var(--color-forest-deep)] text-[var(--color-white)]">
+      <div className="grid grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:px-6 md:grid-cols-[1.3fr_1fr_1fr_1.4fr] md:px-8 lg:gap-x-[6rem] lg:px-[8rem] lg:pb-[5rem] lg:pt-[7rem]">
+        <div className="col-span-2 md:col-span-1">
+          <a href={data.logoUrl} aria-label={data.homeLabel} className="inline-block transition-opacity hover:opacity-85">
+            <Logo company={company} tone="light" className="text-[1.15rem] lg:text-[1.9rem]" />
+          </a>
+          <p className="mt-5 max-w-[24rem] font-sans text-[0.95rem] leading-[1.7] text-[var(--color-white-70)] lg:mt-[2rem] lg:max-w-[34rem] lg:text-[1.35rem] lg:leading-[2.2rem]">{data.about}</p>
+          <ul aria-label={company.socialLabel} className="mt-6 flex gap-3 lg:mt-[2.2rem] lg:gap-[0.9rem]">
+            {company.socialLinks.map((link) => (
+              <li key={link.id}>
+                <a
+                  href={link.url}
+                  {...external(link.url)}
+                  aria-label={link.label}
+                  className="grid size-10 place-items-center rounded-full border border-[var(--color-white-20)] text-[var(--color-white)] transition-[background-color,border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-[var(--color-brass)] hover:bg-[var(--color-brass)] lg:size-[3.6rem] lg:border-[0.0625rem]"
+                >
+                  <Icon name={link.icon} className="size-4 lg:size-[1.4rem]" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {data.linkGroups.map((group) => (
+          <nav key={group.id} aria-label={group.title}>
+            <h2 className={heading}>{group.title}</h2>
+            <ul className="mt-4 flex flex-col gap-2.5 lg:mt-[1.8rem] lg:gap-[1.1rem]">
+              {group.links.map((link) => (
+                <li key={link.id}>
+                  <a href={link.url} className={linkClass}>
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
+
+        <div className="col-span-2 md:col-span-1">
+          <h2 className={heading}>{data.contactTitle}</h2>
+          <ul className="mt-4 flex flex-col gap-3.5 lg:mt-[1.8rem] lg:gap-[1.4rem]">
+            {company.contactItems.map((item) => {
+              const content = (
+                <>
+                  <Icon name={item.icon} className="mt-0.5 size-5 shrink-0 text-[var(--color-brass-light)] lg:mt-[0.2rem] lg:size-[1.6rem]" strokeWidth={1.8} />
+                  <span className="whitespace-pre-line">{item.value}</span>
+                </>
+              );
+              return (
+                <li key={item.id}>
+                  {item.url ? (
+                    <a href={item.url} {...external(item.url)} aria-label={`${item.title}: ${item.value}`} className={`flex items-start gap-3 lg:gap-[1rem] ${linkClass}`}>
+                      {content}
+                    </a>
+                  ) : (
+                    <p className="flex items-start gap-3 font-sans text-[0.95rem] text-[var(--color-white-70)] lg:gap-[1rem] lg:text-[1.35rem]">{content}</p>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </div>
+
+      <div className="mx-4 border-t border-[var(--color-white-12)] py-6 sm:mx-6 md:mx-8 lg:mx-[8rem] lg:border-t-[0.0625rem] lg:py-[2.4rem]">
+        <p className="text-center font-sans text-[0.85rem] text-[var(--color-white-70)] lg:text-[1.25rem]">{copyright}</p>
+      </div>
+    </footer>
+  );
+};
