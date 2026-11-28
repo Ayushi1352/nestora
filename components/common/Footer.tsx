@@ -15,7 +15,7 @@ const external = (url: string) => (url.startsWith("http") ? { target: "_blank", 
  * Deep forest green: the light logo, a short line about the company and the social links; two columns of links; the
  * contact details; then a thin line and the copyright, centred.
  * Phones: the brand block, the two link columns side by side, then the contact details; from 768px up all four
- * columns in one row.
+ * blocks in one row, each as wide as its content, with the leftover width shared equally between them.
  */
 export const Footer = async ({ data, company }: { data?: FooterData; company: CompanyData }) => {
   if (!data) return null;
@@ -25,8 +25,8 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
 
   return (
     <footer className="bg-[var(--color-forest-deep)] text-[var(--color-white)]">
-      <div className="grid grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:px-6 md:grid-cols-[1.3fr_1fr_1fr_1.4fr] md:px-8 lg:gap-x-[6rem] lg:px-[8rem] lg:pb-[5rem] lg:pt-[7rem]">
-        <div className="col-span-2 md:col-span-1">
+      <div className="grid grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:px-6 md:flex md:justify-between md:px-8 lg:gap-x-[6rem] lg:px-[8rem] lg:pb-[5rem] lg:pt-[7rem]">
+        <div className="col-span-2 md:w-[calc((100%-4.5rem)*0.28)] md:shrink-0 lg:w-[24rem]">
           <a href={data.logoUrl} aria-label={data.homeLabel} className="inline-block transition-opacity hover:opacity-85">
             <Logo company={company} tone="light" className="text-[1.15rem] lg:text-[1.9rem]" />
           </a>
@@ -48,7 +48,7 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
         </div>
 
         {data.linkGroups.map((group) => (
-          <nav key={group.id} aria-label={group.title}>
+          <nav key={group.id} aria-label={group.title} className="md:shrink-0">
             <h2 className={heading}>{group.title}</h2>
             <ul className="mt-4 flex flex-col gap-2.5 lg:mt-[1.8rem] lg:gap-[1.1rem]">
               {group.links.map((link) => (
@@ -62,20 +62,22 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
           </nav>
         ))}
 
-        <div className="col-span-2 md:col-span-1">
+        <div className="col-span-2 md:min-w-0">
           <h2 className={heading}>{data.contactTitle}</h2>
           <ul className="mt-4 flex flex-col gap-3.5 lg:mt-[1.8rem] lg:gap-[1.4rem]">
             {company.contactItems.map((item) => {
+              // the contact band shows these on two lines; here they run on one, so from 1024px the column ends with the header's button
+              const value = item.value.replace(/,?\n/g, ", ");
               const content = (
                 <>
                   <Icon name={item.icon} className="mt-0.5 size-5 shrink-0 text-[var(--color-brass-light)] lg:mt-[0.2rem] lg:size-[1.6rem]" strokeWidth={1.8} />
-                  <span className="whitespace-pre-line">{item.value}</span>
+                  <span className="lg:whitespace-nowrap">{value}</span>
                 </>
               );
               return (
                 <li key={item.id}>
                   {item.url ? (
-                    <a href={item.url} {...external(item.url)} aria-label={`${item.title}: ${item.value}`} className={`flex items-start gap-3 lg:gap-[1rem] ${linkClass}`}>
+                    <a href={item.url} {...external(item.url)} aria-label={`${item.title}: ${value}`} className={`flex items-start gap-3 lg:gap-[1rem] ${linkClass}`}>
                       {content}
                     </a>
                   ) : (

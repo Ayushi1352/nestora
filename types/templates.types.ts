@@ -31,8 +31,7 @@ export interface ContactItem {
   id: string;
   icon: string;
   title: string;
-  /** "
-" starts a new line (the address and hours take two lines each, so the contact grid stays aligned) */
+  /** "\n" starts a new line (the address and hours take two lines each, so the contact grid stays aligned) */
   value: string;
   /** without a url the detail is shown as plain text (opening hours) */
   url?: string;
