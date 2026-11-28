@@ -19,7 +19,7 @@ const external = (url: string) => (url.startsWith("http") ? { target: "_blank", 
  */
 export const Footer = async ({ data, company }: { data?: FooterData; company: CompanyData }) => {
   if (!data) return null;
-  const copyright = fill(data.copyrightText, { year: await currentYear() });
+  const [copyrightStart, copyrightEnd = ""] = fill(data.copyrightText, { year: await currentYear() }).split("{poweredBy}");
   const heading = "font-display text-[1.2rem] font-semibold text-[var(--color-white)] lg:text-[1.9rem]";
   const linkClass = "font-sans text-[0.95rem] text-[var(--color-white-70)] transition-colors hover:text-[var(--color-brass-light)] lg:text-[1.35rem]";
 
@@ -91,7 +91,13 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
       </div>
 
       <div className="mx-4 border-t border-[var(--color-white-12)] py-6 sm:mx-6 md:mx-8 lg:mx-[8rem] lg:border-t-[0.0625rem] lg:py-[2.4rem]">
-        <p className="text-center font-sans text-[0.85rem] text-[var(--color-white-70)] lg:text-[1.25rem]">{copyright}</p>
+        <p className="text-center font-sans text-[0.85rem] text-[var(--color-white-70)] lg:text-[1.25rem]">
+          {copyrightStart}
+          <a href={data.poweredBy.url} {...external(data.poweredBy.url)} className="text-[var(--color-white)] underline-offset-4 transition-colors hover:text-[var(--color-brass-light)] hover:underline">
+            {data.poweredBy.label}
+          </a>
+          {copyrightEnd}
+        </p>
       </div>
     </footer>
   );

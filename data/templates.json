@@ -139,7 +139,8 @@
         }
       ],
       "contactTitle": "Contact",
-      "copyrightText": "© {year} Nestora Realty. All Rights Reserved. Powered by Lestow."
+      "copyrightText": "© {year} Nestora Realty. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": { "label": "Lestow", "url": "https://lestow.com/" }
     }
   },
   "categories": {

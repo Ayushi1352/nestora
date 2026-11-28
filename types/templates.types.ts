@@ -73,6 +73,8 @@ export interface FooterData {
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
   copyrightText: string;
+  /** Fills "{poweredBy}" in the copyright line as a link */
+  poweredBy: Omit<LinkItem, "id">;
 }
 
 export interface HeaderData {
