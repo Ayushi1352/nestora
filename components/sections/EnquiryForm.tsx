@@ -15,17 +15,16 @@ const iconClass =
 
 type FieldProps = {
   name: string;
-  icon: string;
   field: FormField;
   type?: string;
   autoComplete?: string;
 };
 
-const Field = ({ name, icon, field: data, type = "text", autoComplete }: FieldProps) => (
+const Field = ({ name, field: data, type = "text", autoComplete }: FieldProps) => (
   <label className="relative flex items-center">
     <span className="sr-only">{data.placeholder}</span>
     <input name={name} type={type} required placeholder={data.placeholder} autoComplete={autoComplete} className={field} />
-    <Icon name={icon} className={iconClass} strokeWidth={1.7} />
+    <Icon name={data.icon} className={iconClass} strokeWidth={1.7} />
   </label>
 );
 
@@ -43,9 +42,9 @@ export const EnquiryForm = ({ data }: { data: EnquiryFormData }) => {
       aria-busy={submit.sending}
       className="mt-6 grid gap-3.5 sm:grid-cols-2 sm:gap-4 lg:mt-[2.2rem] lg:gap-[1.2rem]"
     >
-      <Field name="name" icon="TbUser" field={fields.name} autoComplete="name" />
-      <Field name="phone" icon="TbPhone" type="tel" field={fields.phone} autoComplete="tel" />
-      <Field name="email" icon="TbMail" type="email" field={fields.email} autoComplete="email" />
+      <Field name="name" field={fields.name} autoComplete="name" />
+      <Field name="phone" type="tel" field={fields.phone} autoComplete="tel" />
+      <Field name="email" type="email" field={fields.email} autoComplete="email" />
 
       <label className="relative flex items-center">
         <span className="sr-only">{fields.interest.placeholder}</span>
@@ -59,14 +58,14 @@ export const EnquiryForm = ({ data }: { data: EnquiryFormData }) => {
             </option>
           ))}
         </select>
-        <Icon name="TbHome" className={iconClass} strokeWidth={1.7} />
+        <Icon name={fields.interest.icon} className={iconClass} strokeWidth={1.7} />
         <Icon name="TbChevronDown" className="pointer-events-none absolute right-4 size-4 text-[var(--color-text-muted)] lg:right-[1.5rem] lg:size-[1.5rem]" strokeWidth={2} />
       </label>
 
       <label className="relative flex sm:col-span-2">
         <span className="sr-only">{fields.message.placeholder}</span>
         <textarea name="message" rows={4} placeholder={fields.message.placeholder} className={`${base} h-32 resize-y py-3 lg:h-[8rem] lg:py-[1.1rem]`} />
-        <Icon name="TbMessage2" className={`${iconClass} top-3.5 lg:top-[1.4rem]`} strokeWidth={1.7} />
+        <Icon name={fields.message.icon} className={`${iconClass} top-3.5 lg:top-[1.4rem]`} strokeWidth={1.7} />
       </label>
 
       {submit.showMessage ? (

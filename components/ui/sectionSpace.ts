@@ -7,6 +7,9 @@
  */
 export const sectionSpace = "py-16 sm:py-20 lg:py-[4rem]";
 
+/** The same space above the footer's content, so the gap above the footer matches the gap between sections */
+export const sectionSpaceTop = "pt-16 sm:pt-20 lg:pt-[4rem]";
+
 /** The fixed header's compact height, so a menu link scrolls its section to just below the header */
 export const scrollMargin = "scroll-mt-[4.5rem] lg:scroll-mt-[6.25rem]";
 

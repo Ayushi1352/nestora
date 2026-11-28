@@ -601,8 +601,8 @@
                 "title": "Still have a question?",
                 "text": "Our property advisors reply within an hour.",
                 "button": {
-                  "text": "Call +1 0000000000",
-                  "url": "tel:+10000000000",
+                  "text": "Call {phone}",
+                  "contactId": "phone",
                   "icon": "TbPhone"
                 }
               },
@@ -643,16 +643,20 @@
                 "title": "Schedule a free consultation",
                 "fields": {
                   "name": {
-                    "placeholder": "Full Name *"
+                    "placeholder": "Full Name *",
+                    "icon": "TbUser"
                   },
                   "phone": {
-                    "placeholder": "Phone Number *"
+                    "placeholder": "Phone Number *",
+                    "icon": "TbPhone"
                   },
                   "email": {
-                    "placeholder": "Email Address *"
+                    "placeholder": "Email Address *",
+                    "icon": "TbMail"
                   },
                   "interest": {
                     "placeholder": "I’m interested in *",
+                    "icon": "TbHome",
                     "options": [
                       "Buying a home",
                       "Selling a property",
@@ -662,7 +666,8 @@
                     ]
                   },
                   "message": {
-                    "placeholder": "Tell us about your requirement (optional)"
+                    "placeholder": "Tell us about your requirement (optional)",
+                    "icon": "TbMessage2"
                   }
                 },
                 "button": "Request a Call Back",

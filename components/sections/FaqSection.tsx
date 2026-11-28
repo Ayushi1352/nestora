@@ -1,8 +1,9 @@
 import Image from "next/image";
-import type { FaqData } from "@/types/templates.types";
+import type { CompanyData, FaqData } from "@/types/templates.types";
 import { SectionTitle } from "@/components/ui/SectionHeading";
 import { scrollMargin, sectionSpace, sidePadding } from "@/components/ui/sectionSpace";
 import { Icon } from "@/components/ui/Icon";
+import { fill } from "@/components/ui/text";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 
 /**
@@ -11,8 +12,10 @@ import { FaqAccordion } from "@/components/sections/FaqAccordion";
  * and questions beside it (it follows them when an answer opens). Phones and tablets: the heading and questions first,
  * the photo card after them.
  */
-export const FaqSection = ({ data }: { data?: FaqData }) => {
+export const FaqSection = ({ data, company }: { data?: FaqData; company: CompanyData }) => {
   if (!data) return null;
+  // the call button uses the company phone number, so it is set in one place only
+  const contact = company.contactItems.find((item) => item.id === data.help.button.contactId);
 
   return (
     <section id={data.id} className={`bg-[var(--color-bg-main)] ${scrollMargin} ${sectionSpace}`}>
@@ -23,11 +26,11 @@ export const FaqSection = ({ data }: { data?: FaqData }) => {
             <p className="font-display text-[1.3rem] font-semibold text-[var(--color-white)] lg:text-[2.1rem]">{data.help.title}</p>
             <p className="mt-1 font-sans text-[0.9rem] text-[var(--color-white-70)] lg:mt-[0.5rem] lg:text-[1.3rem]">{data.help.text}</p>
             <a
-              href={data.help.button.url}
+              href={contact?.url}
               className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--color-brass)] px-5 py-2.5 font-sans text-[0.92rem] font-bold text-[var(--color-white)] transition-[background-color,transform] duration-300 hover:-translate-y-0.5 hover:bg-[var(--color-brass-deep)] lg:mt-[1.6rem] lg:gap-[0.7rem] lg:px-[1.8rem] lg:py-[1rem] lg:text-[1.3rem]"
             >
               {data.help.button.icon && <Icon name={data.help.button.icon} className="size-4 lg:size-[1.5rem]" strokeWidth={2} />}
-              {data.help.button.text}
+              {fill(data.help.button.text, { phone: contact?.value ?? "" })}
             </a>
           </div>
         </div>

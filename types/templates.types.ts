@@ -252,13 +252,16 @@ export interface FaqData extends SplitTitle {
   help: {
     title: string;
     text: string;
-    button: ButtonData;
+    /** calls the company's contact detail with this id; "{phone}" in the text is filled with its value */
+    button: Omit<ButtonData, "url"> & { contactId: string };
   };
   items: FaqItem[];
 }
 
 export interface FormField {
   placeholder: string;
+  /** line icon on the left of the field (an icon name from components/ui/Icon.tsx) */
+  icon: string;
 }
 
 export interface EnquiryFormData {

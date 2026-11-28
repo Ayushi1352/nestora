@@ -40,9 +40,11 @@ export const TestimonialsSection = ({ data }: { data?: TestimonialsData }) => {
         </div>
       </div>
 
-      {/* phones: a sideways scroller that snaps card by card (the side padding becomes scroll padding) */}
+      {/* phones: a sideways scroller that snaps card by card (the side padding becomes scroll padding); its bottom
+          padding keeps the cards' shadow from being cut and sits inside the section's own space (-mb-4), so the gap
+          below this section stays the same as between the others */}
       <ul
-        className={`mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 pb-4 sm:scroll-px-6 md:grid md:snap-none md:grid-cols-2 md:gap-5 md:overflow-visible md:pb-0 lg:grid-cols-3 lg:mt-[3.5rem] lg:gap-[2rem] ${sidePadding}`}
+        className={`-mb-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 pb-4 sm:scroll-px-6 md:mb-0 md:grid md:snap-none md:grid-cols-2 md:gap-5 md:overflow-visible md:pb-0 lg:grid-cols-3 lg:mt-[3.5rem] lg:gap-[2rem] ${sidePadding}`}
       >
         {data.items.map((item, index) => (
           <li

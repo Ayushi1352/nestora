@@ -2,6 +2,7 @@ import type { CompanyData, FooterData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { fill } from "@/components/ui/text";
+import { sectionSpaceTop } from "@/components/ui/sectionSpace";
 
 /** Fills `{year}` in the copyright line; cached so the footer can still be prerendered. */
 async function currentYear() {
@@ -25,7 +26,7 @@ export const Footer = async ({ data, company }: { data?: FooterData; company: Co
 
   return (
     <footer className="bg-[var(--color-forest-deep)] text-[var(--color-white)]">
-      <div className="grid grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:px-6 md:flex md:justify-between md:px-8 lg:gap-x-[6rem] lg:px-[8rem] lg:pb-[5rem] lg:pt-[7rem]">
+      <div className={`grid grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 sm:px-6 md:flex md:justify-between md:px-8 lg:gap-x-[6rem] lg:px-[8rem] lg:pb-[5rem] ${sectionSpaceTop}`}>
         <div className="col-span-2 md:w-[calc((100%-4.5rem)*0.28)] md:shrink-0 lg:w-[24rem]">
           <a href={data.logoUrl} aria-label={data.homeLabel} className="inline-block transition-opacity hover:opacity-85">
             <Logo company={company} tone="light" className="text-[1.15rem] lg:text-[1.9rem]" />
