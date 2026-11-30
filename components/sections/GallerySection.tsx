@@ -14,7 +14,7 @@ const Photo = ({ item, sizes }: { item: GalleryItem; sizes: string }) => (
       sizes={sizes}
       className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
     />
-    <figcaption className="absolute inset-x-0 bottom-0 bg-[linear-gradient(to_top,rgba(16,35,31,0.85),transparent)] px-3 pb-2.5 pt-10 transition-[padding] duration-500 group-hover:pb-4 sm:px-5 sm:pb-3.5 sm:pt-12 sm:group-hover:pb-5 lg:px-[2rem] lg:pb-[1.8rem] lg:pt-[6rem] lg:group-hover:pb-[2.4rem]">
+    <figcaption className="absolute inset-x-0 bottom-0 bg-[linear-gradient(to_top,var(--color-photo-fade),transparent)] px-3 pb-2.5 pt-10 transition-[padding] duration-500 group-hover:pb-4 sm:px-5 sm:pb-3.5 sm:pt-12 sm:group-hover:pb-5 lg:px-[2rem] lg:pb-[1.8rem] lg:pt-[6rem] lg:group-hover:pb-[2.4rem]">
       <span className="block font-display text-[0.92rem] font-semibold leading-tight text-[var(--color-white)] sm:text-[1.15rem] lg:text-[1.9rem]">{item.title}</span>
       {/* the place is left out on phones, where the photos are narrow */}
       <span className="mt-0.5 block font-sans text-[0.85rem] text-[var(--color-brass-light)] max-sm:hidden lg:mt-[0.3rem] lg:text-[1.25rem]">{item.caption}</span>

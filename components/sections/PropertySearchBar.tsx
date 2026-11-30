@@ -26,7 +26,7 @@ export const PropertySearchBar = ({ data }: { data: SearchData }) => {
       role="search"
       aria-label={data.label}
       onSubmit={onSubmit}
-      className="grid grid-cols-2 gap-1.5 rounded-2xl bg-[var(--color-white)] p-2 shadow-[0_2rem_4rem_-1.6rem_rgba(0,0,0,0.45)] sm:gap-2 sm:p-3 lg:grid-cols-[1fr_1fr_1fr_auto] lg:gap-0 lg:rounded-[1.4rem] lg:p-[1.1rem]"
+      className="grid grid-cols-2 gap-1.5 rounded-2xl bg-[var(--color-white)] p-2 shadow-[0_2rem_4rem_-1.6rem_var(--color-shadow-dark)] sm:gap-2 sm:p-3 lg:grid-cols-[1fr_1fr_1fr_auto] lg:gap-0 lg:rounded-[1.4rem] lg:p-[1.1rem]"
     >
       {data.fields.map((field, index) => (
         <label

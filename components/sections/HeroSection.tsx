@@ -20,7 +20,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
       <Image src={data.image} alt={data.imageAlt} fill preload quality={80} sizes="100vw" className="-z-10 object-cover object-[60%_center]" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(16,35,31,0.55)_0%,rgba(16,35,31,0.72)_100%)] lg:bg-[linear-gradient(90deg,rgba(16,35,31,0.88)_0%,rgba(16,35,31,0.62)_42%,rgba(16,35,31,0.12)_78%),linear-gradient(0deg,rgba(16,35,31,0.65)_0%,rgba(16,35,31,0)_40%)]"
+        className="absolute inset-0 -z-10 bg-[image:var(--gradient-hero)] lg:bg-[image:var(--gradient-hero-lg)]"
       />
 
       <div className={`pb-6 pt-[5.75rem] sm:pb-10 sm:pt-[7.5rem] lg:pb-0 lg:pt-[10rem] ${sidePadding}`}>

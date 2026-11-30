@@ -27,7 +27,7 @@ const PropertyCard = ({ item, detailsLabel, detailsUrl }: { item: PropertyItem; 
         sizes="(min-width: 1024px) 28vw, (min-width: 768px) 46vw, 92vw"
         className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
       />
-      <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(to_top,rgba(16,35,31,0.85),transparent)]" />
+      <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(to_top,var(--color-photo-fade),transparent)]" />
       <span
         className={`absolute left-4 top-4 rounded-full px-3.5 py-1.5 font-sans text-[0.75rem] font-bold uppercase tracking-[0.08em] text-[var(--color-white)] lg:left-[1.5rem] lg:top-[1.5rem] lg:px-[1.2rem] lg:py-[0.55rem] lg:text-[1.05rem] ${
           item.status === "rent" ? "bg-[var(--color-forest)]" : "bg-[var(--color-brass)]"

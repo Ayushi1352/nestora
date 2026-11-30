@@ -63,7 +63,8 @@ export interface CompanyData {
 export interface FooterLinkGroup {
   id: string;
   title: string;
-  links: LinkItem[];
+  /** ids of the header menu links shown in this column, in this order */
+  linkIds: string[];
 }
 
 export interface FooterData {
@@ -72,6 +73,8 @@ export interface FooterData {
   about: string;
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
+  /** which of the company contact details the footer shows, in this order (the working hours are left out) */
+  contactIds: string[];
   copyrightText: string;
   /** Fills "{poweredBy}" in the copyright line as a link */
   poweredBy: Omit<LinkItem, "id">;
@@ -142,7 +145,8 @@ export interface AboutData extends SplitTitle {
   pointsLabel: string;
   points: string[];
   stats: StatItem[];
-  experience: StatItem;
+  /** a single figure, so it needs no id */
+  experience: Omit<StatItem, "id">;
   image: string;
   imageAlt: string;
   secondImage: string;
@@ -231,7 +235,8 @@ export interface TestimonialsData extends SplitTitle {
   id: string;
   label: string;
   description: string;
-  rating: StatItem;
+  /** a single figure, so it needs no id */
+  rating: Omit<StatItem, "id">;
   /** "{stars} out of 5 stars" */
   ratingLabel: string;
   items: TestimonialItem[];

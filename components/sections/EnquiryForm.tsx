@@ -8,7 +8,7 @@ import { buttonArrow, buttonClass, buttonSize } from "@/components/ui/buttonStyl
 
 /** Soft sage fields with rounded corners and a line icon on the left; white with a brass ring when focused */
 const base =
-  "peer w-full appearance-none rounded-xl border border-transparent bg-[var(--color-bg-sage)] pl-11 pr-4 font-sans text-[0.95rem] font-medium text-[var(--color-forest-ink)] outline-none transition-[background-color,border-color,box-shadow] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-brass)] focus:bg-[var(--color-white)] focus:shadow-[0_0_0_4px_rgba(193,154,91,0.16)] lg:rounded-[0.9rem] lg:border-[0.0625rem] lg:pl-[4.2rem] lg:pr-[1.6rem] lg:text-[1.4rem]";
+  "peer w-full appearance-none rounded-xl border border-transparent bg-[var(--color-bg-sage)] pl-11 pr-4 font-sans text-[0.95rem] font-medium text-[var(--color-forest-ink)] outline-none transition-[background-color,border-color,box-shadow] placeholder:text-[var(--color-text-muted)] focus:border-[var(--color-brass)] focus:bg-[var(--color-white)] focus:shadow-[0_0_0_4px_var(--color-brass-ring)] lg:rounded-[0.9rem] lg:border-[0.0625rem] lg:pl-[4.2rem] lg:pr-[1.6rem] lg:text-[1.4rem]";
 const field = `${base} h-12 lg:h-[4.3rem]`;
 const iconClass =
   "pointer-events-none absolute left-4 size-[1.1rem] text-[var(--color-text-muted)] transition-colors peer-focus:text-[var(--color-brass-deep)] lg:left-[1.5rem] lg:size-[1.6rem]";
@@ -18,10 +18,11 @@ type FieldProps = {
   field: FormField;
   type?: string;
   autoComplete?: string;
+  className?: string;
 };
 
-const Field = ({ name, field: data, type = "text", autoComplete }: FieldProps) => (
-  <label className="relative flex items-center">
+const Field = ({ name, field: data, type = "text", autoComplete, className = "" }: FieldProps) => (
+  <label className={`relative flex items-center ${className}`}>
     <span className="sr-only">{data.placeholder}</span>
     <input name={name} type={type} required placeholder={data.placeholder} autoComplete={autoComplete} className={field} />
     <Icon name={data.icon} className={iconClass} strokeWidth={1.7} />
@@ -44,9 +45,10 @@ export const EnquiryForm = ({ data }: { data: EnquiryFormData }) => {
     >
       <Field name="name" field={fields.name} autoComplete="name" />
       <Field name="phone" type="tel" field={fields.phone} autoComplete="tel" />
-      <Field name="email" type="email" field={fields.email} autoComplete="email" />
+      {/* e-mail addresses run long, so the e-mail and the interest each take a full row */}
+      <Field name="email" type="email" field={fields.email} autoComplete="email" className="sm:col-span-2" />
 
-      <label className="relative flex items-center">
+      <label className="relative flex items-center sm:col-span-2">
         <span className="sr-only">{fields.interest.placeholder}</span>
         <select name="interest" required defaultValue="" className={`${field} pr-10 invalid:text-[var(--color-text-muted)] lg:pr-[4rem]`}>
           <option value="" disabled>

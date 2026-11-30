@@ -49,7 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header data={headerData} company={commonData.company} />
           {children}
           <ScrollReveal />
-          <Footer data={commonData.Footer} company={commonData.company} />
+          <Footer data={commonData.Footer} company={commonData.company} links={headerData?.navLinks} />
         </div>
       </body>
     </html>

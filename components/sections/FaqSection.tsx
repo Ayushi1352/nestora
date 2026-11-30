@@ -22,7 +22,7 @@ export const FaqSection = ({ data, company }: { data?: FaqData; company: Company
       <div className={`mx-auto grid max-w-[44rem] gap-10 lg:max-w-none lg:grid-cols-[38rem_1fr] lg:gap-[6rem] ${sidePadding}`}>
         <div data-reveal className="relative order-2 aspect-[4/3] overflow-hidden rounded-2xl sm:aspect-[16/10] lg:order-1 lg:aspect-auto lg:h-full lg:rounded-[1.6rem]">
           <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 34vw, (min-width: 640px) 42rem, 92vw" className="object-cover" />
-          <div className="absolute inset-x-3 bottom-3 rounded-xl bg-[rgba(31,61,54,0.94)] p-5 backdrop-blur-sm sm:inset-x-5 sm:bottom-5 lg:inset-x-[1.6rem] lg:bottom-[1.6rem] lg:rounded-[1.2rem] lg:p-[2.2rem]">
+          <div className="absolute inset-x-3 bottom-3 rounded-xl bg-[var(--color-forest-glass)] p-5 backdrop-blur-sm sm:inset-x-5 sm:bottom-5 lg:inset-x-[1.6rem] lg:bottom-[1.6rem] lg:rounded-[1.2rem] lg:p-[2.2rem]">
             <p className="font-display text-[1.3rem] font-semibold text-[var(--color-white)] lg:text-[2.1rem]">{data.help.title}</p>
             <p className="mt-1 font-sans text-[0.9rem] text-[var(--color-white-70)] lg:mt-[0.5rem] lg:text-[1.3rem]">{data.help.text}</p>
             <a

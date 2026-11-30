@@ -26,6 +26,8 @@
   --color-white-70: rgba(255, 255, 255, 0.7);
   --color-white-20: rgba(255, 255, 255, 0.2);
   --color-white-12: rgba(255, 255, 255, 0.12);
+  --color-white-6: rgba(255, 255, 255, 0.06);
+  --color-white-3: rgba(255, 255, 255, 0.03);
 
   /* Backgrounds and borders */
   --color-bg-main: #ffffff;
@@ -39,4 +41,18 @@
   /* Shadows and overlays */
   --color-shadow-strong: rgba(16, 35, 31, 0.22);
   --color-overlay: rgba(16, 35, 31, 0.55);
+  /* the glow under the brass buttons */
+  --color-shadow-brass: rgba(165, 128, 63, 0.7);
+  /* the hero search bar's shadow over the photo */
+  --color-shadow-dark: rgba(0, 0, 0, 0.45);
+  /* the brass ring around a form field in focus */
+  --color-brass-ring: rgba(193, 154, 91, 0.16);
+  /* the dark fade at the bottom of the photos, under the captions and prices */
+  --color-photo-fade: rgba(16, 35, 31, 0.85);
+  /* the FAQ help card over its photo */
+  --color-forest-glass: rgba(31, 61, 54, 0.94);
+  /* the hero photo's shade: even on phones and tablets; from 1024px up dark on the left, behind the text, and at the bottom, behind the search */
+  --gradient-hero: linear-gradient(180deg, rgba(16, 35, 31, 0.55) 0%, rgba(16, 35, 31, 0.72) 100%);
+  --gradient-hero-lg: linear-gradient(90deg, rgba(16, 35, 31, 0.88) 0%, rgba(16, 35, 31, 0.62) 42%, rgba(16, 35, 31, 0.12) 78%),
+    linear-gradient(0deg, rgba(16, 35, 31, 0.65) 0%, rgba(16, 35, 31, 0) 40%);
 }

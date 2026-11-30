@@ -83,62 +83,16 @@
         {
           "id": "explore",
           "title": "Explore",
-          "links": [
-            {
-              "id": "home",
-              "label": "Home",
-              "url": "#home"
-            },
-            {
-              "id": "about",
-              "label": "About Us",
-              "url": "#about"
-            },
-            {
-              "id": "properties",
-              "label": "Properties",
-              "url": "#properties"
-            },
-            {
-              "id": "gallery",
-              "label": "Gallery",
-              "url": "#gallery"
-            },
-            {
-              "id": "contact",
-              "label": "Contact",
-              "url": "#contact"
-            }
-          ]
+          "linkIds": ["home", "about", "properties", "services"]
         },
         {
-          "id": "services",
-          "title": "Services",
-          "links": [
-            {
-              "id": "buy",
-              "label": "Buy a Home",
-              "url": "#services"
-            },
-            {
-              "id": "sell",
-              "label": "Sell Your Property",
-              "url": "#services"
-            },
-            {
-              "id": "rent",
-              "label": "Rent & Lease",
-              "url": "#services"
-            },
-            {
-              "id": "faq",
-              "label": "FAQs",
-              "url": "#faq"
-            }
-          ]
+          "id": "discover",
+          "title": "Discover",
+          "linkIds": ["gallery", "testimonials", "faq"]
         }
       ],
       "contactTitle": "Contact",
+      "contactIds": ["phone", "email", "address"],
       "copyrightText": "© {year} Nestora Realty. All Rights Reserved. Powered by {poweredBy}.",
       "poweredBy": { "label": "Lestow", "url": "https://lestow.com/" }
     }
@@ -322,7 +276,6 @@
                 }
               ],
               "experience": {
-                "id": "experience",
                 "value": "15+",
                 "label": "Years of\nExperience"
               },
@@ -556,7 +509,6 @@
               "titleAccent": "Across NCR",
               "description": "Here’s what homeowners and investors say about working with us.",
               "rating": {
-                "id": "rating",
                 "value": "4.9",
                 "label": "Average rating from 600+ reviews"
               },

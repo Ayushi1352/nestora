@@ -7,7 +7,7 @@ export const buttonSize =
  * so the colour changes smoothly)
  */
 export const buttonClass =
-  "group relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-[var(--color-brass)] font-sans font-bold text-[var(--color-white)] shadow-[0_0.8rem_1.6rem_-1rem_rgba(165,128,63,0.7)] transition-transform duration-300 before:absolute before:inset-0 before:-z-10 before:bg-[var(--color-forest)] before:opacity-0 before:transition-opacity before:duration-300 hover:-translate-y-0.5 hover:before:opacity-100 disabled:cursor-wait disabled:opacity-80";
+  "group relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-[var(--color-brass)] font-sans font-bold text-[var(--color-white)] shadow-[0_0.8rem_1.6rem_-1rem_var(--color-shadow-brass)] transition-transform duration-300 before:absolute before:inset-0 before:-z-10 before:bg-[var(--color-forest)] before:opacity-0 before:transition-opacity before:duration-300 hover:-translate-y-0.5 hover:before:opacity-100 disabled:cursor-wait disabled:opacity-80";
 
 /** Outlined button on a dark background ("Talk to an Expert"): fills white on hover */
 export const ghostButtonClass =

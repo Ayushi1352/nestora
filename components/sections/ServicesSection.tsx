@@ -29,7 +29,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
             key={item.id}
             data-reveal
             data-reveal-delay={(index % 3) * 80}
-            className={`group relative flex flex-col rounded-2xl border border-[var(--color-white-12)] bg-white/[0.03] p-6 transition-[border-color,background-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brass)] hover:bg-white/[0.06] lg:rounded-[1.4rem] lg:border-[0.0625rem] lg:p-[2.4rem]`}
+            className={`group relative flex flex-col rounded-2xl border border-[var(--color-white-12)] bg-[var(--color-white-3)] p-6 transition-[border-color,background-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brass)] hover:bg-[var(--color-white-6)] lg:rounded-[1.4rem] lg:border-[0.0625rem] lg:p-[2.4rem]`}
           >
             <div className="flex items-start justify-between">
               <span className="grid size-14 place-items-center rounded-full border border-[var(--color-brass)] text-[var(--color-brass-light)] transition-colors duration-300 group-hover:bg-[var(--color-brass)] group-hover:text-[var(--color-forest-deep)] lg:size-[5.4rem] lg:border-[0.125rem]">
