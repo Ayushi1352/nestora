@@ -20,15 +20,15 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
         <div data-reveal className="relative order-2 aspect-square w-full lg:order-1 lg:aspect-auto lg:h-full">
           <span aria-hidden="true" className="absolute left-0 top-0 h-[42%] w-[42%] rounded-2xl border-2 border-[var(--color-brass)] lg:rounded-[1.6rem] lg:border-[0.15rem]" />
           <div className="absolute bottom-[16%] left-[4%] top-[4%] w-[80%] overflow-hidden rounded-2xl shadow-[0_2rem_3.5rem_-2rem_var(--color-shadow-strong)] lg:rounded-[1.6rem]">
-            <Image src={data.image} alt={data.imageAlt} fill quality={85} sizes="(min-width: 1024px) 32vw, (min-width: 640px) 35rem, 80vw" className="object-cover" />
+            <Image src={data.primaryImage} alt={data.primaryImageAlt} fill quality={85} sizes="(min-width: 1024px) 32vw, (min-width: 640px) 35rem, 80vw" className="object-cover" />
           </div>
           <div className="absolute bottom-0 right-0 h-[38%] w-[50%] overflow-hidden rounded-2xl border-[0.35rem] border-[var(--color-white)] shadow-[0_2rem_3rem_-1.6rem_var(--color-shadow-strong)] lg:rounded-[1.4rem] lg:border-[0.6rem]">
-            <Image src={data.secondImage} alt={data.secondImageAlt} fill quality={85} sizes="(min-width: 1024px) 20vw, (min-width: 640px) 22rem, 50vw" className="object-cover" />
+            <Image src={data.secondaryImage} alt={data.secondaryImageAlt} fill quality={85} sizes="(min-width: 1024px) 20vw, (min-width: 640px) 22rem, 50vw" className="object-cover" />
           </div>
           <p className="absolute right-[2%] top-[10%] flex flex-col rounded-2xl bg-[var(--color-forest)] px-4 py-3 shadow-[0_1.6rem_3rem_-1.6rem_var(--color-shadow-strong)] sm:px-6 sm:py-5 lg:rounded-[1.4rem] lg:px-[2.2rem] lg:py-[1.9rem]">
-            <span className="font-display text-[2rem] font-semibold leading-none text-[var(--color-brass-light)] sm:text-[2.6rem] lg:text-[4.4rem]">{data.experience.value}</span>
+            <span className="font-display text-[2rem] font-semibold leading-none text-[var(--color-brass-light)] sm:text-[2.6rem] lg:text-[4.4rem]">{data.badge.value}</span>
             <span className="mt-1.5 whitespace-pre-line font-sans text-[0.78rem] font-semibold leading-snug text-[var(--color-white-85)] sm:text-[0.9rem] lg:mt-[0.7rem] lg:text-[1.3rem]">
-              {data.experience.label}
+              {data.badge.label}
             </span>
           </p>
         </div>

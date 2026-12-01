@@ -1,5 +1,3 @@
-import type { SplitTitle } from "@/types/templates.types";
-
 /*
   Sizes from 1024px up are set on a 1920px canvas: 1 canvas pixel = 0.0625rem
   (the root font is 100vw / 120 there, at most 16px, so 1920px, 1440px and 1024px screens show the same layout,
@@ -40,16 +38,15 @@ export const Eyebrow = ({ label, tone = "dark", className = "" }: EyebrowProps) 
  * tablets the highlighted words always start a new line, so a title never breaks in the middle of them; from 1024px up
  * they follow on the same line unless `breakAccent` is set.
  */
-export const TitleWords = ({ data, breakAccent = false }: { data: SplitTitle; breakAccent?: boolean }) => (
+export const TitleWords = ({ data, breakAccent = false }: { data: { titleTop: string; titleAccent: string }; breakAccent?: boolean }) => (
   <>
     {data.titleTop}{" "}
     <em className={`font-medium italic text-[var(--color-brass)] ${breakAccent ? "block" : "block lg:inline"}`}>{data.titleAccent}</em>
-    {data.titleEnd ? ` ${data.titleEnd}` : null}
   </>
 );
 
 type SectionTitleProps = {
-  data: SplitTitle & { label: string; description: string };
+  data: { label: string; titleTop: string; titleAccent: string; description: string };
   align?: "center" | "left";
   tone?: "light" | "dark";
   /** the highlighted words on their own line from 1024px up too (for titles in a narrow column) */

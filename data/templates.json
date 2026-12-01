@@ -83,18 +83,34 @@
         {
           "id": "explore",
           "title": "Explore",
-          "linkIds": ["home", "about", "properties", "services"]
+          "linkIds": [
+            "home",
+            "about",
+            "properties",
+            "services"
+          ]
         },
         {
           "id": "discover",
           "title": "Discover",
-          "linkIds": ["gallery", "testimonials", "faq"]
+          "linkIds": [
+            "gallery",
+            "testimonials",
+            "faq"
+          ]
         }
       ],
       "contactTitle": "Contact",
-      "contactIds": ["phone", "email", "address"],
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
       "copyrightText": "© {year} Nestora Realty. All Rights Reserved. Powered by {poweredBy}.",
-      "poweredBy": { "label": "Lestow", "url": "https://lestow.com/" }
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
     }
   },
   "categories": {
@@ -275,14 +291,14 @@
                   "label": "Prime Projects"
                 }
               ],
-              "experience": {
+              "badge": {
                 "value": "15+",
                 "label": "Years of\nExperience"
               },
-              "image": "/images/about-facade.webp",
-              "imageAlt": "The layered stone and glass facade of a modern home with warm lights and plants on its balconies",
-              "secondImage": "/images/about-handshake.webp",
-              "secondImageAlt": "A buyer and an agent shaking hands over a small house model and a set of keys"
+              "primaryImage": "/images/about-facade.webp",
+              "primaryImageAlt": "The layered stone and glass facade of a modern home with warm lights and plants on its balconies",
+              "secondaryImage": "/images/about-handshake.webp",
+              "secondaryImageAlt": "A buyer and an agent shaking hands over a small house model and a set of keys"
             }
           }
         },
