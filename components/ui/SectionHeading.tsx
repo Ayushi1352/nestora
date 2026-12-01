@@ -5,11 +5,11 @@
 */
 
 /** Size of every section title on phones and tablets; from 1024px up the canvas size */
-export const titleSize =
+const titleSize =
   "text-[length:min(2.2rem,calc((100vw-2rem)/10))] leading-[1.18] sm:text-[2.7rem] lg:text-[4.2rem] lg:leading-[4.8rem]";
 
 /** Size of the text under a title */
-export const introSize = "text-base leading-[1.65] sm:text-lg lg:text-[1.5rem] lg:leading-[2.4rem]";
+const introSize = "text-base leading-[1.65] sm:text-lg lg:text-[1.5rem] lg:leading-[2.4rem]";
 
 type EyebrowProps = {
   label: string;
@@ -19,7 +19,7 @@ type EyebrowProps = {
 };
 
 /** Small brass label with a brass dot-and-line before it: "•— FEATURED LISTINGS" */
-export const Eyebrow = ({ label, tone = "dark", className = "" }: EyebrowProps) => (
+const Eyebrow = ({ label, tone = "dark", className = "" }: EyebrowProps) => (
   <p
     className={`flex items-center gap-3 font-sans text-[0.78rem] font-bold uppercase leading-none tracking-[0.22em] sm:text-[0.85rem] lg:gap-[1.1rem] lg:text-[1.3rem] ${
       tone === "light" ? "text-[var(--color-brass-light)]" : "text-[var(--color-brass-deep)]"
@@ -38,7 +38,7 @@ export const Eyebrow = ({ label, tone = "dark", className = "" }: EyebrowProps) 
  * tablets the highlighted words always start a new line, so a title never breaks in the middle of them; from 1024px up
  * they follow on the same line unless `breakAccent` is set.
  */
-export const TitleWords = ({ data, breakAccent = false }: { data: { titleTop: string; titleAccent: string }; breakAccent?: boolean }) => (
+const TitleWords = ({ data, breakAccent = false }: { data: { titleTop: string; titleAccent: string }; breakAccent?: boolean }) => (
   <>
     {data.titleTop}{" "}
     <em className={`font-medium italic text-[var(--color-brass)] ${breakAccent ? "block" : "block lg:inline"}`}>{data.titleAccent}</em>
