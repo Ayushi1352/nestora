@@ -33,9 +33,9 @@ export const Footer = async ({ data, company, links = [] }: { data?: FooterData;
           <a href={data.logoUrl} aria-label={data.homeLabel} className="inline-block transition-opacity hover:opacity-85">
             <Logo company={company} tone="light" className="text-[1.15rem] lg:text-[1.9rem]" />
           </a>
-          <p className="mt-4 max-w-[24rem] font-sans text-[0.95rem] leading-[1.7] text-[var(--color-white-70)] lg:mt-[1.4rem] lg:max-w-[34rem] lg:text-[1.35rem] lg:leading-[2.2rem]">{data.about}</p>
-          <ul aria-label={company.socialLabel} className="mt-5 flex gap-3 lg:mt-[1.6rem] lg:gap-[0.9rem]">
-            {company.socialLinks.map((link) => (
+          <p className="mt-4 max-w-[24rem] font-sans text-[0.95rem] leading-[1.7] text-[var(--color-white-70)] lg:mt-[1.4rem] lg:max-w-[34rem] lg:text-[1.35rem] lg:leading-[2.2rem]">{data.description}</p>
+          <ul aria-label={data.socialLabel} className="mt-5 flex gap-3 lg:mt-[1.6rem] lg:gap-[0.9rem]">
+            {data.socialLinks.map((link) => (
               <li key={link.id}>
                 <a
                   href={link.url}
@@ -70,7 +70,7 @@ export const Footer = async ({ data, company, links = [] }: { data?: FooterData;
           <ul className="mt-3 flex flex-col gap-3 lg:mt-[1.4rem] lg:gap-[1.1rem]">
             {contactItems.map((item) => {
               // the contact band shows these on two lines; here they run on one, so from 1024px the column ends with the header's button
-              const value = item.value.replace(/,?\n/g, ", ");
+              const value = item.lines.join("\n").replace(/,?\n/g, ", ");
               const content = (
                 <>
                   <Icon name={item.icon} className="mt-0.5 size-5 shrink-0 text-[var(--color-brass-light)] lg:mt-[0.2rem] lg:size-[1.6rem]" strokeWidth={1.8} />

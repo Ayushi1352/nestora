@@ -15,7 +15,7 @@ import { FaqAccordion } from "@/components/sections/FaqAccordion";
 export const FaqSection = ({ data, company }: { data?: FaqData; company: CompanyData }) => {
   if (!data) return null;
   // the call button uses the company phone number, so it is set in one place only
-  const contact = company.contactItems.find((item) => item.id === data.help.button.contactId);
+  const contact = company.contactItems.find((item) => item.id === data.help.buttonContactId);
 
   return (
     <section id={data.id} className={`bg-[var(--color-bg-main)] ${scrollMargin} ${sectionSpace}`}>
@@ -29,8 +29,8 @@ export const FaqSection = ({ data, company }: { data?: FaqData; company: Company
               href={contact?.url}
               className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--color-brass)] px-5 py-2.5 font-sans text-[0.92rem] font-bold text-[var(--color-white)] transition-[background-color,transform] duration-300 hover:-translate-y-0.5 hover:bg-[var(--color-brass-deep)] lg:mt-[1.6rem] lg:gap-[0.7rem] lg:px-[1.8rem] lg:py-[1rem] lg:text-[1.3rem]"
             >
-              {data.help.button.icon && <Icon name={data.help.button.icon} className="size-4 lg:size-[1.5rem]" strokeWidth={2} />}
-              {fill(data.help.button.text, { phone: contact?.value ?? "" })}
+              {data.help.buttonIcon && <Icon name={data.help.buttonIcon} className="size-4 lg:size-[1.5rem]" strokeWidth={2} />}
+              {fill(data.help.buttonText, { phone: contact?.lines[0] ?? "" })}
             </a>
           </div>
         </div>

@@ -27,7 +27,11 @@ export default function Home() {
       <GallerySection data={sectionData.Gallery?.variants?.RealEstateGallery1} />
       <TestimonialsSection data={sectionData.Testimonials?.variants?.RealEstateTestimonials1} />
       <FaqSection data={sectionData.Faq?.variants?.RealEstateFaq1} company={commonData.company} />
-      <ContactSection data={sectionData.Contact?.variants?.RealEstateContact1} company={commonData.company} />
+      <ContactSection
+        data={sectionData.Contact?.variants?.RealEstateContact1}
+        form={sectionData.EnquiryForm?.variants?.RealEstateEnquiryForm1}
+        company={commonData.company}
+      />
     </main>
   );
 }

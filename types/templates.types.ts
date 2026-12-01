@@ -29,7 +29,7 @@ export interface ContactItem {
   id: string;
   icon: string;
   title: string;
-  value: string;
+  lines: string[];
   url?: string;
 }
 
@@ -48,8 +48,6 @@ export interface CompanyData {
   logoMarkWidth: number;
   logoMarkHeight: number;
   contactItems: ContactItem[];
-  socialLinks: SocialLink[];
-  socialLabel: string;
 }
 
 export interface FooterLinkGroup {
@@ -61,7 +59,9 @@ export interface FooterLinkGroup {
 export interface FooterData {
   logoUrl: string;
   homeLabel: string;
-  about: string;
+  description: string;
+  socialLabel: string;
+  socialLinks: SocialLink[];
   linkGroups: FooterLinkGroup[];
   contactTitle: string;
   contactIds: string[];
@@ -76,7 +76,8 @@ export interface HeaderData {
   logoUrl: string;
   homeLabel: string;
   navLinks: LinkItem[];
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
   mainNavLabel: string;
   mobileNavLabel: string;
   openMenuLabel: string;
@@ -104,7 +105,7 @@ export interface SearchData {
 
 export interface HeroData {
   id: string;
-  badge: string;
+  label: string;
   titleTop: string;
   titleAccent: string;
   description: string;
@@ -167,7 +168,7 @@ export interface PropertiesData {
   titleTop: string;
   titleAccent: string;
   description: string;
-  detailsLabel: string;
+  detailsText: string;
   detailsUrl: string;
   emptyText: string;
   resetLabel: string;
@@ -178,7 +179,7 @@ export interface ServiceItem {
   id: string;
   icon: string;
   title: string;
-  description: string;
+  text: string;
 }
 
 export interface ServicesData {
@@ -187,7 +188,7 @@ export interface ServicesData {
   titleTop: string;
   titleAccent: string;
   description: string;
-  linkLabel: string;
+  linkText: string;
   linkUrl: string;
   items: ServiceItem[];
 }
@@ -250,11 +251,9 @@ export interface FaqData {
   help: {
     title: string;
     text: string;
-    button: {
-      text: string;
-      icon: string;
-      contactId: string;
-    };
+    buttonText: string;
+    buttonContactId: string;
+    buttonIcon: string;
   };
   items: FaqItem[];
 }
@@ -265,18 +264,14 @@ export interface FormField {
 }
 
 export interface EnquiryFormData {
-  title: string;
   fields: {
     name: FormField;
     phone: FormField;
     email: FormField;
-    interest: {
-      placeholder: string;
-      icon: string;
-      options: string[];
-    };
+    interest: FormField;
     message: FormField;
   };
+  interestOptions: string[];
   button: string;
   sending: string;
   note: string;
@@ -291,7 +286,9 @@ export interface ContactData {
   titleTop: string;
   titleAccent: string;
   description: string;
-  form: EnquiryFormData;
+  form: {
+    title: string;
+  };
 }
 
 interface Variants<T> {
@@ -322,6 +319,7 @@ export interface NestoraTemplateData {
         Testimonials?: Variants<TestimonialsData>;
         Faq?: Variants<FaqData>;
         Contact?: Variants<ContactData>;
+        EnquiryForm?: Variants<EnquiryFormData>;
       };
       templateComponents: {
         [template: string]: {

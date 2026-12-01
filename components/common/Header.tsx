@@ -16,8 +16,8 @@ import { sectionId, useActiveSection } from "@/components/ui/useActiveSection";
  */
 export const Header = ({ data, company }: { data?: HeaderData; company: CompanyData }) => {
   // the button's section is watched too, so reaching it clears the last link's mark (FAQ) instead of keeping it
-  const active = useActiveSection(data ? [...data.navLinks.map((link) => link.url), data.button.url] : []);
-  const buttonCurrent = data ? sectionId(data.button.url) === active : false;
+  const active = useActiveSection(data ? [...data.navLinks.map((link) => link.url), data.buttonUrl] : []);
+  const buttonCurrent = data ? sectionId(data.buttonUrl) === active : false;
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -83,13 +83,13 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
 
         <div className="ml-auto flex items-center gap-3 lg:ml-0">
           <a
-            href={data.button.url}
+            href={data.buttonUrl}
             aria-current={buttonCurrent ? "location" : undefined}
             className={`${buttonClass} h-11 gap-2 rounded-full px-5 text-[0.9rem] max-sm:hidden lg:h-[3.9rem] lg:gap-[0.8rem] lg:px-[2.1rem] lg:text-[1.3rem] ${
               buttonCurrent ? "ring-2 ring-[var(--color-brass-light)] ring-offset-2 lg:ring-[0.15rem] lg:ring-offset-[0.2rem]" : ""
             }`}
           >
-            {data.button.text}
+            {data.buttonText}
             <Icon name="TbArrowUpRight" className={`${buttonArrow} size-4 lg:size-[1.5rem]`} strokeWidth={2.2} />
           </a>
           <button
@@ -144,8 +144,8 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
               );
             })}
             <li className="pt-5 sm:hidden">
-              <a href={data.button.url} onClick={() => setOpen(false)} className={`${buttonClass} h-12 w-full gap-2 rounded-full text-base`}>
-                {data.button.text}
+              <a href={data.buttonUrl} onClick={() => setOpen(false)} className={`${buttonClass} h-12 w-full gap-2 rounded-full text-base`}>
+                {data.buttonText}
                 <Icon name="TbArrowUpRight" className={`${buttonArrow} size-5`} strokeWidth={2.2} />
               </a>
             </li>

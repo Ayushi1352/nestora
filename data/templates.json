@@ -23,30 +23,45 @@
           "id": "phone",
           "icon": "TbPhone",
           "title": "Call Us",
-          "value": "+1 0000000000",
+          "lines": [
+            "+1 0000000000"
+          ],
           "url": "tel:+10000000000"
         },
         {
           "id": "email",
           "icon": "TbMail",
           "title": "Email Us",
-          "value": "info@xyz.com",
+          "lines": [
+            "info@xyz.com"
+          ],
           "url": "mailto:info@xyz.com"
         },
         {
           "id": "address",
           "icon": "TbMapPin",
           "title": "Visit Our Office",
-          "value": "123 Main Street,\nNew York, NY 10001",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
           "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
         },
         {
           "id": "hours",
           "icon": "TbClock",
           "title": "Working Hours",
-          "value": "Mon – Sat\n9:30 AM – 7:00 PM"
+          "lines": [
+            "Mon – Sat",
+            "9:30 AM – 7:00 PM"
+          ]
         }
-      ],
+      ]
+    },
+    "Footer": {
+      "logoUrl": "#home",
+      "homeLabel": "Nestora Realty — back to top",
+      "description": "Verified homes, honest advice and a team that stays with you from the first visit to the day you get your keys.",
       "socialLabel": "Follow Nestora",
       "socialLinks": [
         {
@@ -73,12 +88,7 @@
           "label": "YouTube",
           "url": "https://www.youtube.com/"
         }
-      ]
-    },
-    "Footer": {
-      "logoUrl": "#home",
-      "homeLabel": "Nestora Realty — back to top",
-      "about": "Verified homes, honest advice and a team that stays with you from the first visit to the day you get your keys.",
+      ],
       "linkGroups": [
         {
           "id": "explore",
@@ -158,10 +168,8 @@
                   "url": "#faq"
                 }
               ],
-              "button": {
-                "text": "Contact Us",
-                "url": "#contact"
-              },
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
               "mainNavLabel": "Main",
               "mobileNavLabel": "Mobile",
               "openMenuLabel": "Open menu",
@@ -173,7 +181,7 @@
           "variants": {
             "RealEstateHero1": {
               "id": "home",
-              "badge": "100% Verified Properties · Zero Hidden Charges",
+              "label": "100% Verified Properties · Zero Hidden Charges",
               "titleTop": "Discover a Home\nThat Feels Like",
               "titleAccent": "Yours",
               "description": "Verified villas, apartments and workspaces in the city’s finest\nneighbourhoods, with guidance you can trust at every step.",
@@ -310,7 +318,7 @@
               "titleTop": "Handpicked Homes for",
               "titleAccent": "Every Lifestyle",
               "description": "Three of our most loved listings right now: a private villa, a family apartment and a premium workspace.",
-              "detailsLabel": "Enquire",
+              "detailsText": "Enquire",
               "detailsUrl": "#contact",
               "emptyText": "No property matches this search yet — tell us what you need and we’ll find it for you.",
               "resetLabel": "Show all properties",
@@ -415,26 +423,26 @@
               "titleTop": "Property Services",
               "titleAccent": "Under One Roof",
               "description": "Whether you are buying your first home or growing a portfolio, our specialists handle every detail.",
-              "linkLabel": "Get started",
+              "linkText": "Get started",
               "linkUrl": "#contact",
               "items": [
                 {
                   "id": "buy",
                   "icon": "TbHomeSearch",
                   "title": "Buy a Home",
-                  "description": "Shortlists matched to your budget, guided site visits and expert negotiation on price."
+                  "text": "Shortlists matched to your budget, guided site visits and expert negotiation on price."
                 },
                 {
                   "id": "sell",
                   "icon": "TbHomeDollar",
                   "title": "Sell Your Property",
-                  "description": "Accurate valuation, professional photos and marketing to serious, verified buyers."
+                  "text": "Accurate valuation, professional photos and marketing to serious, verified buyers."
                 },
                 {
                   "id": "rent",
                   "icon": "TbKey",
                   "title": "Rent & Lease",
-                  "description": "Homes and offices for rent, tenant verification and clear, fair lease agreements."
+                  "text": "Homes and offices for rent, tenant verification and clear, fair lease agreements."
                 }
               ]
             }
@@ -568,11 +576,9 @@
               "help": {
                 "title": "Still have a question?",
                 "text": "Our property advisors reply within an hour.",
-                "button": {
-                  "text": "Call {phone}",
-                  "contactId": "phone",
-                  "icon": "TbPhone"
-                }
+                "buttonText": "Call {phone}",
+                "buttonContactId": "phone",
+                "buttonIcon": "TbPhone"
               },
               "items": [
                 {
@@ -608,43 +614,49 @@
               "titleAccent": "Perfect Place",
               "description": "Share a few details and a property advisor will call you back within one working hour.",
               "form": {
-                "title": "Schedule a free consultation",
-                "fields": {
-                  "name": {
-                    "placeholder": "Full Name *",
-                    "icon": "TbUser"
-                  },
-                  "phone": {
-                    "placeholder": "Phone Number *",
-                    "icon": "TbPhone"
-                  },
-                  "email": {
-                    "placeholder": "Email Address *",
-                    "icon": "TbMail"
-                  },
-                  "interest": {
-                    "placeholder": "I’m interested in *",
-                    "icon": "TbHome",
-                    "options": [
-                      "Buying a home",
-                      "Selling a property",
-                      "Renting or leasing",
-                      "Investment advice",
-                      "Commercial space"
-                    ]
-                  },
-                  "message": {
-                    "placeholder": "Tell us about your requirement (optional)",
-                    "icon": "TbMessage2"
-                  }
-                },
-                "button": "Request a Call Back",
-                "sending": "Sending...",
-                "note": "We respect your privacy. No spam, ever.",
-                "successTitle": "Thank you, {name}!",
-                "success": "Your request has been received. A property advisor will call you shortly.",
-                "closeLabel": "Close message"
+                "title": "Schedule a free consultation"
               }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "RealEstateEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Full Name *",
+                  "icon": "TbUser"
+                },
+                "phone": {
+                  "placeholder": "Phone Number *",
+                  "icon": "TbPhone"
+                },
+                "email": {
+                  "placeholder": "Email Address *",
+                  "icon": "TbMail"
+                },
+                "interest": {
+                  "placeholder": "I’m interested in *",
+                  "icon": "TbHome"
+                },
+                "message": {
+                  "placeholder": "Tell us about your requirement (optional)",
+                  "icon": "TbMessage2"
+                }
+              },
+              "interestOptions": [
+                "Buying a home",
+                "Selling a property",
+                "Renting or leasing",
+                "Investment advice",
+                "Commercial space"
+              ],
+              "button": "Request a Call Back",
+              "sending": "Sending...",
+              "note": "We respect your privacy. No spam, ever.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your request has been received. A property advisor will call you shortly.",
+              "closeLabel": "Close message"
             }
           }
         }

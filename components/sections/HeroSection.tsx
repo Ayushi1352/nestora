@@ -27,7 +27,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
         <div data-reveal className="max-w-[40rem] lg:max-w-[70rem]">
           <p className="inline-flex items-center gap-2 rounded-full border border-[var(--color-white-20)] bg-[var(--color-white-12)] px-4 py-2 font-sans text-[0.8rem] font-semibold text-[var(--color-white)] backdrop-blur-md max-sm:py-1.5 max-sm:text-[0.74rem] sm:text-[0.88rem] lg:gap-[0.8rem] lg:border-[0.0625rem] lg:px-[1.5rem] lg:py-[0.8rem] lg:text-[1.25rem]">
             <Icon name="TbCircleCheck" className="size-4 text-[var(--color-brass-light)] lg:size-[1.5rem]" strokeWidth={2} />
-            {data.badge}
+            {data.label}
           </p>
           <h1 className="mt-4 font-display text-[length:min(2.4rem,calc((100vw-2rem)/8.6))] font-semibold leading-[1.1] text-[var(--color-white)] sm:mt-5 sm:text-[3.4rem] lg:mt-[2rem] lg:text-[5.6rem] lg:leading-[6.4rem]">
             {titleLines.map((line, index) => (

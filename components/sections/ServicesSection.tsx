@@ -43,12 +43,12 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
               </span>
             </div>
             <h3 className="mt-6 font-display text-[1.4rem] font-semibold text-[var(--color-white)] lg:mt-[1.8rem] lg:text-[2.2rem]">{item.title}</h3>
-            <p className="mt-2 flex-1 font-sans text-[0.95rem] leading-[1.65] text-[var(--color-white-70)] lg:mt-[0.9rem] lg:text-[1.4rem] lg:leading-[2.2rem]">{item.description}</p>
+            <p className="mt-2 flex-1 font-sans text-[0.95rem] leading-[1.65] text-[var(--color-white-70)] lg:mt-[0.9rem] lg:text-[1.4rem] lg:leading-[2.2rem]">{item.text}</p>
             <a
               href={data.linkUrl}
               className="mt-5 inline-flex items-center gap-2 self-start font-sans text-[0.9rem] font-bold text-[var(--color-brass-light)] transition-colors hover:text-[var(--color-white)] lg:mt-[1.4rem] lg:gap-[0.6rem] lg:text-[1.3rem]"
             >
-              {data.linkLabel}
+              {data.linkText}
               <span className="sr-only">: {item.title}</span>
               <Icon name="TbArrowRight" className="size-4 transition-transform duration-300 group-hover:translate-x-1 lg:size-[1.4rem]" strokeWidth={2.2} />
             </a>

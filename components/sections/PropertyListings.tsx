@@ -16,7 +16,7 @@ const matches = (item: PropertyItem, search: PropertySearch) =>
  * the location, three details and an "Enquire" link. On hover the card lifts and the photo zooms in a little.
  * Cards that appear after a filter change fade in (@starting-style).
  */
-const PropertyCard = ({ item, detailsLabel, detailsUrl }: { item: PropertyItem; detailsLabel: string; detailsUrl: string }) => (
+const PropertyCard = ({ item, detailsText, detailsUrl }: { item: PropertyItem; detailsText: string; detailsUrl: string }) => (
   <li className={`group flex flex-col overflow-hidden rounded-2xl bg-[var(--color-white)] shadow-[0_1.4rem_3rem_-2rem_var(--color-shadow-strong)] transition-[opacity,transform,box-shadow] duration-500 starting:translate-y-4 starting:opacity-0 hover:-translate-y-1.5 hover:shadow-[0_2.4rem_4rem_-2.4rem_var(--color-shadow-strong)] lg:rounded-[1.4rem]`}>
     <div className="relative aspect-[4/3] overflow-hidden lg:aspect-auto lg:h-[25rem]">
       <Image
@@ -62,7 +62,7 @@ const PropertyCard = ({ item, detailsLabel, detailsUrl }: { item: PropertyItem; 
         href={detailsUrl}
         className="mt-auto flex items-center justify-between border-t border-[var(--color-border)] pt-4 font-sans text-[0.92rem] font-bold text-[var(--color-forest)] transition-colors hover:text-[var(--color-brass-deep)] lg:border-t-[0.0625rem] lg:pt-[1.4rem] lg:text-[1.3rem]"
       >
-        {detailsLabel}
+        {detailsText}
         <span className="sr-only">: {item.title}</span>
         <span className="grid size-9 place-items-center rounded-full bg-[var(--color-forest)] text-[var(--color-white)] transition-[background-color,transform] duration-300 group-hover:rotate-45 group-hover:bg-[var(--color-brass)] lg:size-[3rem]">
           <Icon name="TbArrowUpRight" className="size-4 lg:size-[1.4rem]" strokeWidth={2.2} />
@@ -93,7 +93,7 @@ export const PropertyListings = ({ data }: { data: PropertiesData }) => {
       {items.length > 0 ? (
         <ul className={`mx-auto mt-10 grid max-w-[30rem] gap-6 sm:max-w-[34rem] md:max-w-none md:grid-cols-2 md:gap-5 lg:mt-[4.5rem] lg:grid-cols-3 lg:gap-[2.4rem] ${sidePadding}`}>
           {items.map((item) => (
-            <PropertyCard key={item.id} item={item} detailsLabel={data.detailsLabel} detailsUrl={data.detailsUrl} />
+            <PropertyCard key={item.id} item={item} detailsText={data.detailsText} detailsUrl={data.detailsUrl} />
           ))}
         </ul>
       ) : (
