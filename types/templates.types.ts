@@ -41,12 +41,11 @@ export interface SocialLink {
 }
 
 export interface CompanyData {
-  logoText: string;
-  logoSubtext: string;
-  logoMark: string;
-  logoMarkLight: string;
-  logoMarkWidth: number;
-  logoMarkHeight: number;
+  logo: string;
+  logoLight: string;
+  logoAlt: string;
+  logoWidth: number;
+  logoHeight: number;
   contactItems: ContactItem[];
 }
 

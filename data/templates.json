@@ -12,12 +12,11 @@
       "lang": "en"
     },
     "company": {
-      "logoText": "Nestora",
-      "logoSubtext": "Realty",
-      "logoMark": "/images/nestora-mark.svg",
-      "logoMarkLight": "/images/nestora-mark-light.svg",
-      "logoMarkWidth": 48,
-      "logoMarkHeight": 48,
+      "logo": "/images/nestora-logo.png",
+      "logoLight": "/images/nestora-logo-light.png",
+      "logoAlt": "Nestora Realty",
+      "logoWidth": 664,
+      "logoHeight": 161,
       "contactItems": [
         {
           "id": "phone",
